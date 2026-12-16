@@ -54,6 +54,8 @@ collections:
           - { label: "Verkooppunt 2 · link", name: "winkel2_url", widget: "string" }
           - { label: "Verkooppunt 3 · naam", name: "winkel3", widget: "string" }
           - { label: "Verkooppunt 3 · link", name: "winkel3_url", widget: "string" }
+          - { label: "Verkooppunt 4 · naam", name: "winkel4", widget: "string" }
+          - { label: "Verkooppunt 4 · link", name: "winkel4_url", widget: "string" }
           - { label: "Knoppen · knop 3", name: "knop_3", widget: "string" }
           - { label: "Knoppen · noot onder de knoppen", name: "knop_noot", widget: "text" }
           - { label: "Terugblik · titel", name: "t_titel", widget: "string" }
@@ -215,6 +217,8 @@ collections:
           - { label: "Verkooppunt 2 · link", name: "winkel2_url", widget: "string" }
           - { label: "Verkooppunt 3 · naam", name: "winkel3", widget: "string" }
           - { label: "Verkooppunt 3 · link", name: "winkel3_url", widget: "string" }
+          - { label: "Verkooppunt 4 · naam", name: "winkel4", widget: "string" }
+          - { label: "Verkooppunt 4 · link", name: "winkel4_url", widget: "string" }
           - { label: "Knoppen · knop bestellen Frans", name: "knop_bestel_fr", widget: "string" }
           - { label: "Knoppen · knop 3", name: "knop_3", widget: "string" }
           - { label: "Knoppen · noot onder de knoppen", name: "knop_noot", widget: "text" }
