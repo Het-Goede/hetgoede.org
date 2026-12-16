@@ -227,6 +227,10 @@
   fieldset.keuze input,.akkoord input{display:inline-block;vertical-align:middle;margin:0 8px 3px 0}
   .topbar .in{justify-content:space-between}
   .bestel-top{font-size:13px;line-height:1;color:var(--groen);border:1px solid var(--groen);border-radius:999px;padding:6px 14px;text-decoration:none}
+  .winkels-titel{font-size:14px;color:var(--taupe);margin:0 0 -4px;text-align:center}
+  .winkels{display:grid;grid-template-columns:1.5fr .9fr 1.3fr;gap:8px}
+  .winkels .btn{width:100%;text-align:center;margin:0;padding:17px 6px;font-size:14px;white-space:nowrap}
+  @media (max-width:560px){ .winkels{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
@@ -268,10 +272,15 @@
     <p>Dit boek heeft niet alle antwoorden. Het is wel een aanzet. Een holistisch startpunt om te vertrekken, op weg naar een visie.</p>
     <figure class="makers"><img src="/makers.webp" alt="Etienne, Geert Degrande en Wim Floré" loading="lazy" width="896" height="1344"><figcaption>Etienne, Geert Degrande en Wim Floré</figcaption></figure>
     <div class="kies" id="kies">
-      <a class="btn btn-primary" href="https://shop.untold-publishing.com/products/het-goede" target="_blank" rel="noopener">Bestel je boek</a>
+      <p class="winkels-titel">Koop het boek bij</p>
+      <div class="winkels">
+        <a class="btn btn-primary" data-bestel href="https://www.standaardboekhandel.be/p/het-goede-9789493600003" target="_blank" rel="noopener">Standaard Boekhandel</a>
+        <a class="btn btn-primary" data-bestel href="https://www.bol.com/be/nl/p/het-goede/9300000403862697/" target="_blank" rel="noopener">bol.com</a>
+        <a class="btn btn-primary" data-bestel href="https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore" target="_blank" rel="noopener">Managementboek</a>
+      </div>
       <a class="btn btn-plain" href="#meedoen">Word deel van de beweging</a>
     </div>
-    <p class="kies-noot">24,95 euro. Gratis verzending in België, Nederland en Frankrijk.</p>
+    <p class="kies-noot">24,95 euro. Ook in de winkels van Standaard Boekhandel en Fnac. Elke boekhandel kan het bestellen met ISBN 9789493600003.</p>
   </div>
 </section>
 
@@ -320,10 +329,15 @@
     <p>Ze begint klein, maar denkt groot. Door krachten te bundelen wil ze uitgroeien tot een beweging die mee richting geeft aan de wereld.</p>
     <p class="oproep">Laten we samen democratie en de spelregels van onze samenleving heruitvinden.</p>
     <div class="kies">
-      <a class="btn btn-primary" href="https://shop.untold-publishing.com/products/het-goede" target="_blank" rel="noopener">Bestel je boek</a>
+      <p class="winkels-titel">Koop het boek bij</p>
+      <div class="winkels">
+        <a class="btn btn-primary" data-bestel href="https://www.standaardboekhandel.be/p/het-goede-9789493600003" target="_blank" rel="noopener">Standaard Boekhandel</a>
+        <a class="btn btn-primary" data-bestel href="https://www.bol.com/be/nl/p/het-goede/9300000403862697/" target="_blank" rel="noopener">bol.com</a>
+        <a class="btn btn-primary" data-bestel href="https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore" target="_blank" rel="noopener">Managementboek</a>
+      </div>
       <a class="btn btn-plain" href="#meedoen">Word deel van de beweging</a>
     </div>
-    <p class="kies-noot">24,95 euro. Gratis verzending in België, Nederland en Frankrijk.</p>
+    <p class="kies-noot">24,95 euro. Ook in de winkels van Standaard Boekhandel en Fnac. Elke boekhandel kan het bestellen met ISBN 9789493600003.</p>
   </div>
 </section>
 
@@ -396,7 +410,7 @@
     </details>
     <details>
       <summary><span class="vr">Waar kan ik het boek kopen?</span></summary>
-      <div class="body"><p>In de <a href="https://shop.untold-publishing.com/products/het-goede">webshop van Untold</a>, voor 24,95 euro. Verzending is gratis in België, Nederland en Frankrijk.</p></div>
+      <div class="body"><p>Vanaf 17 december ligt het goede in de boekhandel, voor 24,95 euro. Online koop je het bij <a href="https://www.standaardboekhandel.be/p/het-goede-9789493600003">Standaard Boekhandel</a>, <a href="https://www.bol.com/be/nl/p/het-goede/9300000403862697/">bol.com</a> en <a href="https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore">Managementboek</a>. Je vindt het ook in de winkels van Standaard Boekhandel en Fnac, en elke boekhandel kan het bestellen met ISBN 9789493600003.</p></div>
     </details>
     <details>
       <summary><span class="vr">Hoe werkt de beweging?</span></summary>
@@ -427,7 +441,7 @@
 
 <script>
 /* ---- instellingen ---- */
-var BESTEL_URL = "https://shop.untold-publishing.com/products/het-goede";     /* productpagina in de webshop van Untold */
+var BESTEL_URL = "";     /* leeg: de knoppen verwijzen naar de verkooppunten (winkel1_url tot winkel3_url in het CMS) */
 var LINKEDIN_URL = "https://www.linkedin.com/company/146680064/";   /* adres van de LinkedIn-pagina Het Goede */
 var TAAL = document.documentElement.lang === "fr" ? "fr" : "nl";
 
