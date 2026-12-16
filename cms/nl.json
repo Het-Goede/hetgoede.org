@@ -18,9 +18,9 @@
   "b_p2": "Hij begint bij de oerknal en eindigt bij een meisje van twaalf dat vraagt of er altijd hoop is. Daartussen liggen de grote vragen van het menszijn.",
   "b_p3": "Dit boek heeft niet alle antwoorden. Het is wel een aanzet. Een holistisch startpunt om te vertrekken, op weg naar een visie.",
   "b_makers": "Etienne, Geert Degrande en Wim Floré",
-  "knop_bestel": "Bestel je boek",
+  "knop_bestel": "Koop het boek bij",
   "knop_3": "Word deel van de beweging",
-  "knop_noot": "24,95 euro. Gratis verzending in België, Nederland en Frankrijk.",
+  "knop_noot": "24,95 euro. Ook in de winkels van Standaard Boekhandel en Fnac. Elke boekhandel kan het bestellen met ISBN 9789493600003.",
   "v_titel": "Een visie voor de komende eeuw",
   "v_intro": "In de komende honderd jaar moet het mogelijk zijn om vanuit het goede te komen tot:",
   "v_punt1": "harmonieus en in vrede samenleven van alle bevolkingen en alle levende wezens",
@@ -75,7 +75,7 @@
     },
     {
       "vraag": "Waar kan ik het boek kopen?",
-      "antwoord": "In de [webshop van Untold](https://shop.untold-publishing.com/products/het-goede), voor 24,95 euro. Verzending is gratis in België, Nederland en Frankrijk."
+      "antwoord": "Vanaf 17 december ligt het goede in de boekhandel, voor 24,95 euro. Online koop je het bij [Standaard Boekhandel](https://www.standaardboekhandel.be/p/het-goede-9789493600003), [bol.com](https://www.bol.com/be/nl/p/het-goede/9300000403862697/) en [Managementboek](https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore). Je vindt het ook in de winkels van Standaard Boekhandel en Fnac, en elke boekhandel kan het bestellen met ISBN 9789493600003."
     },
     {
       "vraag": "Hoe werkt de beweging?",
@@ -95,5 +95,11 @@
   "t_titel": "Terugblik op 26 november",
   "t_p1": "Op 26 november stelden we het boek voor bij Floreac in Lochristi. Met 325 mensen in de zaal werd het een warme en inspirerende avond.",
   "t_p2": "Wim Demessemaekers van Untold, Etienne, Geert Degrande en Wim Floré namen het woord. Daarna gingen Charlotte De Mey, Dimitri Barbe, Mieke De Vylder en Peter Depauw in gesprek, onder leiding van Ilse Gysel.",
-  "t_p3": "Dank aan iedereen die erbij was en mee de schouders zette onder deze avond."
+  "t_p3": "Dank aan iedereen die erbij was en mee de schouders zette onder deze avond.",
+  "winkel1": "Standaard Boekhandel",
+  "winkel1_url": "https://www.standaardboekhandel.be/p/het-goede-9789493600003",
+  "winkel2": "bol.com",
+  "winkel2_url": "https://www.bol.com/be/nl/p/het-goede/9300000403862697/",
+  "winkel3": "Managementboek",
+  "winkel3_url": "https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore"
 }

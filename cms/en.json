@@ -19,10 +19,10 @@
   "b_p3": "This book does not have all the answers. It is a first step. A holistic starting point, on the way to a vision.",
   "b_taal": "The book is available in Dutch as Het goede and in French as Le bien.",
   "b_makers": "Etienne, Geert Degrande and Wim Floré",
-  "knop_bestel": "Order the Dutch edition",
+  "knop_bestel": "Buy the Dutch edition at",
   "knop_bestel_fr": "Order the French edition",
   "knop_3": "Join the movement",
-  "knop_noot": "24.95 euros. Free shipping to Belgium, the Netherlands and France.",
+  "knop_noot": "24.95 euros. The Dutch edition is also in Standaard Boekhandel and Fnac stores, and any bookshop can order it with ISBN 9789493600003. The French edition is sold in the Untold webshop, with free shipping to Belgium, the Netherlands and France.",
   "t_titel": "Looking back on 26 November",
   "t_p1": "On 26 November we presented the book at Floreac in Lochristi, Belgium. With 325 people in the room, it became a warm and inspiring evening.",
   "t_p2": "Wim Demessemaekers of Untold, Etienne, Geert Degrande and Wim Floré took the floor. Charlotte De Mey, Dimitri Barbe, Mieke De Vylder and Peter Depauw then joined a panel conversation led by Ilse Gysel.",
@@ -84,7 +84,7 @@
     },
     {
       "vraag": "Where can I buy the book?",
-      "antwoord": "In the Untold webshop, in [Dutch](https://shop.untold-publishing.com/products/het-goede) and in [French](https://shop.untold-publishing.com/products/le-bien), for 24.95 euros. Shipping is free to Belgium, the Netherlands and France."
+      "antwoord": "From 17 December the Dutch edition is in bookshops, for 24.95 euros. Online you can buy it at [Standaard Boekhandel](https://www.standaardboekhandel.be/p/het-goede-9789493600003), [bol.com](https://www.bol.com/be/nl/p/het-goede/9300000403862697/) and [Managementboek](https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore), and any bookshop can order it with ISBN 9789493600003. The French edition is available in the [Untold webshop](https://shop.untold-publishing.com/products/le-bien), also for 24.95 euros."
     },
     {
       "vraag": "How does the movement work?",
@@ -97,5 +97,11 @@
   ],
   "volg_linkedin": "Follow the good on LinkedIn",
   "volg_instagram": "Follow Untold on Instagram",
-  "colofon": "Het goede is published by Untold: Books That Matter\nuntold-books.com"
+  "colofon": "Het goede is published by Untold: Books That Matter\nuntold-books.com",
+  "winkel1": "Standaard Boekhandel",
+  "winkel1_url": "https://www.standaardboekhandel.be/p/het-goede-9789493600003",
+  "winkel2": "bol.com",
+  "winkel2_url": "https://www.bol.com/be/nl/p/het-goede/9300000403862697/",
+  "winkel3": "Managementboek",
+  "winkel3_url": "https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore"
 }

@@ -227,6 +227,10 @@
   fieldset.keuze input,.akkoord input{display:inline-block;vertical-align:middle;margin:0 8px 3px 0}
   .topbar .in{justify-content:space-between}
   .bestel-top{font-size:13px;line-height:1;color:var(--groen);border:1px solid var(--groen);border-radius:999px;padding:6px 14px;text-decoration:none}
+  .winkels-titel{font-size:14px;color:var(--taupe);margin:0 0 -4px;text-align:center}
+  .winkels{display:grid;grid-template-columns:1.5fr .9fr 1.3fr;gap:8px}
+  .winkels .btn{width:100%;text-align:center;margin:0;padding:17px 6px;font-size:14px;white-space:nowrap}
+  @media (max-width:560px){ .winkels{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
@@ -268,7 +272,12 @@
     <p>{{b_p3}}</p>
     <figure class="makers"><img src="/makers.webp" alt="{{a:b_makers}}" loading="lazy" width="896" height="1344"><figcaption>{{b_makers}}</figcaption></figure>
     <div class="kies" id="kies">
-      <a class="btn btn-primary" href="https://shop.untold-publishing.com/products/het-goede" target="_blank" rel="noopener">{{knop_bestel}}</a>
+      <p class="winkels-titel">{{knop_bestel}}</p>
+      <div class="winkels">
+        <a class="btn btn-primary" data-bestel href="{{a:winkel1_url}}" target="_blank" rel="noopener">{{winkel1}}</a>
+        <a class="btn btn-primary" data-bestel href="{{a:winkel2_url}}" target="_blank" rel="noopener">{{winkel2}}</a>
+        <a class="btn btn-primary" data-bestel href="{{a:winkel3_url}}" target="_blank" rel="noopener">{{winkel3}}</a>
+      </div>
       <a class="btn btn-plain" href="#meedoen">{{knop_3}}</a>
     </div>
     <p class="kies-noot">{{knop_noot}}</p>
@@ -320,7 +329,12 @@
     <p>{{d_p2}}</p>
     <p class="oproep">{{d_slot}}</p>
     <div class="kies">
-      <a class="btn btn-primary" href="https://shop.untold-publishing.com/products/het-goede" target="_blank" rel="noopener">{{knop_bestel}}</a>
+      <p class="winkels-titel">{{knop_bestel}}</p>
+      <div class="winkels">
+        <a class="btn btn-primary" data-bestel href="{{a:winkel1_url}}" target="_blank" rel="noopener">{{winkel1}}</a>
+        <a class="btn btn-primary" data-bestel href="{{a:winkel2_url}}" target="_blank" rel="noopener">{{winkel2}}</a>
+        <a class="btn btn-primary" data-bestel href="{{a:winkel3_url}}" target="_blank" rel="noopener">{{winkel3}}</a>
+      </div>
       <a class="btn btn-plain" href="#meedoen">{{knop_3}}</a>
     </div>
     <p class="kies-noot">{{knop_noot}}</p>
@@ -396,7 +410,7 @@
 
 <script>
 /* ---- instellingen ---- */
-var BESTEL_URL = "https://shop.untold-publishing.com/products/het-goede";     /* productpagina in de webshop van Untold */
+var BESTEL_URL = "";     /* leeg: de knoppen verwijzen naar de verkooppunten (winkel1_url tot winkel3_url in het CMS) */
 var LINKEDIN_URL = "https://www.linkedin.com/company/146680064/";   /* adres van de LinkedIn-pagina Het Goede */
 var TAAL = document.documentElement.lang === "fr" ? "fr" : "nl";
 
