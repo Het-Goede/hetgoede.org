@@ -84,7 +84,7 @@
     },
     {
       "vraag": "Where can I buy the book?",
-      "antwoord": "From 17 December the Dutch edition is in bookshops, for 24.95 euros. Online you can buy it at [Standaard Boekhandel](https://www.standaardboekhandel.be/p/het-goede-9789493600003), [bol.com](https://www.bol.com/be/nl/p/het-goede/9300000403862697/) and [Managementboek](https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore), and any bookshop can order it with ISBN 9789493600003. The French edition is available in the [Untold webshop](https://shop.untold-publishing.com/products/le-bien), also for 24.95 euros."
+      "antwoord": "From 17 December the Dutch edition is in bookshops, for 24.95 euros. Online you can buy it at [Standaard Boekhandel](https://www.standaardboekhandel.be/p/het-goede-9789493600003), [bol.com](https://www.bol.com/be/nl/p/het-goede/9300000403862697/), [Managementboek](https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore) and [Fnac](https://www.nl.fnac.be/a23926262/Geert-Degrande-Het-goede), and any bookshop can order it with ISBN 9789493600003. The French edition is available in the [Untold webshop](https://shop.untold-publishing.com/products/le-bien), also for 24.95 euros."
     },
     {
       "vraag": "How does the movement work?",
@@ -103,5 +103,7 @@
   "winkel2": "bol.com",
   "winkel2_url": "https://www.bol.com/be/nl/p/het-goede/9300000403862697/",
   "winkel3": "Managementboek",
-  "winkel3_url": "https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore"
+  "winkel3_url": "https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore",
+  "winkel4": "Fnac",
+  "winkel4_url": "https://www.nl.fnac.be/a23926262/Geert-Degrande-Het-goede"
 }

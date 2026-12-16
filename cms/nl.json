@@ -75,7 +75,7 @@
     },
     {
       "vraag": "Waar kan ik het boek kopen?",
-      "antwoord": "Vanaf 17 december ligt het goede in de boekhandel, voor 24,95 euro. Online koop je het bij [Standaard Boekhandel](https://www.standaardboekhandel.be/p/het-goede-9789493600003), [bol.com](https://www.bol.com/be/nl/p/het-goede/9300000403862697/) en [Managementboek](https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore). Je vindt het ook in de winkels van Standaard Boekhandel en Fnac, en elke boekhandel kan het bestellen met ISBN 9789493600003."
+      "antwoord": "Vanaf 17 december ligt het goede in de boekhandel, voor 24,95 euro. Online koop je het bij [Standaard Boekhandel](https://www.standaardboekhandel.be/p/het-goede-9789493600003), [bol.com](https://www.bol.com/be/nl/p/het-goede/9300000403862697/), [Managementboek](https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore) en [Fnac](https://www.nl.fnac.be/a23926262/Geert-Degrande-Het-goede). Je vindt het ook in de winkels van Standaard Boekhandel en Fnac, en elke boekhandel kan het bestellen met ISBN 9789493600003."
     },
     {
       "vraag": "Hoe werkt de beweging?",
@@ -101,5 +101,7 @@
   "winkel2": "bol.com",
   "winkel2_url": "https://www.bol.com/be/nl/p/het-goede/9300000403862697/",
   "winkel3": "Managementboek",
-  "winkel3_url": "https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore"
+  "winkel3_url": "https://www.managementboek.nl/boek/9789493600003/het-goede-etienne-flore",
+  "winkel4": "Fnac",
+  "winkel4_url": "https://www.nl.fnac.be/a23926262/Geert-Degrande-Het-goede"
 }
