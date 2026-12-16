@@ -47,7 +47,13 @@ collections:
           - { label: "Boek · alinea 2", name: "b_p2", widget: "text" }
           - { label: "Boek · alinea 3", name: "b_p3", widget: "text" }
           - { label: "Boek · bijschrift foto auteurs", name: "b_makers", widget: "string" }
-          - { label: "Knoppen · knop 1 (bestellen)", name: "knop_bestel", widget: "string", hint: "Staat onder het boek en onder de vereniging" }
+          - { label: "Knoppen · zin boven de verkooppunten", name: "knop_bestel", widget: "string", hint: "Staat onder het boek en onder de vereniging" }
+          - { label: "Verkooppunt 1 · naam", name: "winkel1", widget: "string" }
+          - { label: "Verkooppunt 1 · link", name: "winkel1_url", widget: "string" }
+          - { label: "Verkooppunt 2 · naam", name: "winkel2", widget: "string" }
+          - { label: "Verkooppunt 2 · link", name: "winkel2_url", widget: "string" }
+          - { label: "Verkooppunt 3 · naam", name: "winkel3", widget: "string" }
+          - { label: "Verkooppunt 3 · link", name: "winkel3_url", widget: "string" }
           - { label: "Knoppen · knop 3", name: "knop_3", widget: "string" }
           - { label: "Knoppen · noot onder de knoppen", name: "knop_noot", widget: "text" }
           - { label: "Terugblik · titel", name: "t_titel", widget: "string" }
@@ -202,7 +208,13 @@ collections:
           - { label: "Boek · alinea 3", name: "b_p3", widget: "text" }
           - { label: "Boek · beschikbare talen", name: "b_taal", widget: "text" }
           - { label: "Boek · bijschrift foto auteurs", name: "b_makers", widget: "string" }
-          - { label: "Knoppen · knop 1 (bestellen)", name: "knop_bestel", widget: "string", hint: "Staat onder het boek en onder de vereniging" }
+          - { label: "Knoppen · zin boven de verkooppunten (Nederlandse editie)", name: "knop_bestel", widget: "string", hint: "Staat onder het boek en onder de vereniging" }
+          - { label: "Verkooppunt 1 · naam", name: "winkel1", widget: "string" }
+          - { label: "Verkooppunt 1 · link", name: "winkel1_url", widget: "string" }
+          - { label: "Verkooppunt 2 · naam", name: "winkel2", widget: "string" }
+          - { label: "Verkooppunt 2 · link", name: "winkel2_url", widget: "string" }
+          - { label: "Verkooppunt 3 · naam", name: "winkel3", widget: "string" }
+          - { label: "Verkooppunt 3 · link", name: "winkel3_url", widget: "string" }
           - { label: "Knoppen · knop bestellen Frans", name: "knop_bestel_fr", widget: "string" }
           - { label: "Knoppen · knop 3", name: "knop_3", widget: "string" }
           - { label: "Knoppen · noot onder de knoppen", name: "knop_noot", widget: "text" }
